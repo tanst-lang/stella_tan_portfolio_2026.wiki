@@ -19,10 +19,10 @@ My end users will be potential employers, clients and universities. These users 
     - Spec3
 - The website must be functional
     - each page is properly linked
-    - 
+    - links work as they should
     - Spec3
-- Req3
-    - Spec1
+- must look professional/ formal
+    - no over the top images or colours
     - Spec2
     - Spec3
 
