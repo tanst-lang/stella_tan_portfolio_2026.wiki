@@ -16,30 +16,30 @@ My end users will be potential employers, clients and universities. These users 
 - A navigation Bar
     - Link to Homepage
     - ties into the aesthetic of the rest of the page
-    - Spec3
+    - clear labeling for each page
 - The website must be functional
     - each page is properly linked
     - links work as they should
-    - Spec3
+    - all images show up
 - must look professional/ formal
     - no over the top images or colours
-    - Spec2
-    - Spec3
+    - use more neutral colurs
+    - use formal language 
 
 ## Implications
 
 ### Aesthetics
->Aesthetics is about...
+>Aesthetics is about how the website looks e.g. background colour, images, layout, images and text size, font, text colour etc
 
->I will address this by...
+>I will address this by using appropriate colours, text, images etc to make the website look formal
 
 ### Functionality
->Functionality is about...
+>Functionality is about how the website works e.g. links to pages, image links, hyperlinks, anchor links
 
->I will address this by...
+>I will address this by ensuring there are no mistakes in links when coding and constantly check on the live preview when making changes
 
 ### Usability
->Usability is about...
+>Usability is about how usable the website is for everyone e.g. readable text for people hard of sight, clearly linked pages, a navigator bar, 
 
->I will address this by...
+>I will address this by labeling links with clear names, make the text a comfortable size and having a visable navigation bar.
 
