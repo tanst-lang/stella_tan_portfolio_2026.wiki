@@ -15,16 +15,16 @@ My end users will be potential employers, clients and universities. These users 
 
 - A navigation Bar
     - Link to Homepage
-    - ties into the aesthetic of the rest of the page
+    - dark blue background to stand out
     - clear labeling for each page
-- The website must be functional
-    - each page is properly linked
-    - links work as they should
-    - all images show up
+- The website must be easy for everyone to use
+    - all text is large and visible
+    - text has appropriate contrast to background
+    - links are large and easy to see/ accessible
 - must look professional/ formal
     - no over the top images or colours
-    - use more neutral colurs
-    - use formal language 
+    - use rgb(178, 194, 218) for the background and white for the text background
+    - correct spelling, grammar and punctuation
 
 ## Implications
 
