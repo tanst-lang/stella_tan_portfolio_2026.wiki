@@ -14,12 +14,12 @@ My end users will be potential employers, clients and universities. These users 
 ## Requirements
 
 - A navigation Bar
-    - Link to Homepage
+    - display as flex and use flex wrap to ensure all links are visible on all devices
     - dark blue background to stand out
     - clear labeling for each page
 - The website must be easy for everyone to use
     - all text is large and visible
-    - text has appropriate contrast to background
+    - use font-size:_vw; in css for titles so they dont wrap if viewed on smaller device
     - links are large and easy to see/ accessible
 - must look professional/ formal
     - no over the top images or colours
