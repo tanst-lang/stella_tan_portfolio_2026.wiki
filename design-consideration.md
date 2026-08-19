@@ -21,6 +21,7 @@ My end users will be potential employers, clients and universities. These users 
     - all text is large and visible
     - use font-size:_vw; in css for titles so they dont wrap if viewed on smaller device
     - links are large and easy to see/ accessible
+    -all items are in flex boxes to make sure it is useable for all device sizes 
 - must look professional/ formal
     - no over the top images or colours
     - use rgb(178, 194, 218) for the background and white for the text background
